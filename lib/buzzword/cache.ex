@@ -13,7 +13,7 @@ defmodule Buzzword.Cache do
 
   @typedoc "A tuple of phrase and points"
   @type buzzword :: {phrase, points}
-  @typedoc "A map assigning points to phrases"
+  @typedoc "A map pairing each phrase to its points"
   @type buzzwords :: %{phrase => points}
   @typedoc "Buzzword phrase"
   @type phrase :: String.t()
